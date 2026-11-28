@@ -1,0 +1,276 @@
+{
+  "baseline": {
+    "seconds": 19.84340749999683,
+    "nodes": 1347,
+    "failures": []
+  },
+  "map": {
+    "seconds": 64.57031360000838,
+    "nodes": 1347,
+    "failures": []
+  },
+  "variants": [
+    {
+      "variant": "optional-plain",
+      "changed_line": 46,
+      "full": {
+        "seconds": 17.84920989999955,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_converters.py::TestOptional::test_fail",
+          "tests/test_converters.py::TestOptional::test_success_with_none",
+          "tests/test_converters.py::TestOptional::test_success_with_type"
+        ]
+      },
+      "selected_count": 3,
+      "selected": {
+        "seconds": 3.575142200003029,
+        "nodes": 3,
+        "failures": [
+          "tests/test_converters.py::TestOptional::test_fail",
+          "tests/test_converters.py::TestOptional::test_success_with_none",
+          "tests/test_converters.py::TestOptional::test_success_with_type"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.006671588980943
+    },
+    {
+      "variant": "default-factory",
+      "changed_line": 112,
+      "full": {
+        "seconds": 16.54548440000508,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_converters.py::TestDefaultIfNone::test_none_factory"
+        ]
+      },
+      "selected_count": 1,
+      "selected": {
+        "seconds": 3.4595652999996673,
+        "nodes": 1,
+        "failures": [
+          "tests/test_converters.py::TestDefaultIfNone::test_none_factory"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.0007423904974016571
+    },
+    {
+      "variant": "truthy-on",
+      "changed_line": 156,
+      "full": {
+        "seconds": 18.51965719999862,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_converters.py::TestToBool::test_falsy",
+          "tests/test_converters.py::TestToBool::test_truthy"
+        ]
+      },
+      "selected_count": 9,
+      "selected": {
+        "seconds": 5.053976800001692,
+        "nodes": 9,
+        "failures": [
+          "tests/test_converters.py::TestToBool::test_falsy",
+          "tests/test_converters.py::TestToBool::test_truthy"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.013323317128702716
+    },
+    {
+      "variant": "lt-boundary",
+      "changed_line": 450,
+      "full": {
+        "seconds": 20.071991599994362,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_validators.py::TestLtLeGeGt::test_check_invalid[lt-4]"
+        ]
+      },
+      "selected_count": 4,
+      "selected": {
+        "seconds": 5.009994899999583,
+        "nodes": 4,
+        "failures": [
+          "tests/test_validators.py::TestLtLeGeGt::test_check_invalid[lt-4]"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.0029695619896066283
+    },
+    {
+      "variant": "max-length",
+      "changed_line": 506,
+      "full": {
+        "seconds": 18.70708079999895,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_validators.py::TestMaxLen::test_check_valid[spam]",
+          "tests/test_validators.py::TestMaxLen::test_check_valid[value4]"
+        ]
+      },
+      "selected_count": 8,
+      "selected": {
+        "seconds": 4.5912504000007175,
+        "nodes": 8,
+        "failures": [
+          "tests/test_validators.py::TestMaxLen::test_check_valid[spam]",
+          "tests/test_validators.py::TestMaxLen::test_check_valid[value4]"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.011847360983794242
+    },
+    {
+      "variant": "min-length",
+      "changed_line": 535,
+      "full": {
+        "seconds": 17.93615470000077,
+        "nodes": 1347,
+        "failures": [
+          "tests/test_validators.py::TestMinLen::test_check_valid[value2]",
+          "tests/test_validators.py::TestMinLen::test_check_valid[value3]"
+        ]
+      },
+      "selected_count": 6,
+      "selected": {
+        "seconds": 4.312378199989325,
+        "nodes": 6,
+        "failures": [
+          "tests/test_validators.py::TestMinLen::test_check_valid[value2]",
+          "tests/test_validators.py::TestMinLen::test_check_valid[value3]"
+        ]
+      },
+      "random_trace_replay": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "random_exact_probability": 0.008892139375266894
+    }
+  ]
+}

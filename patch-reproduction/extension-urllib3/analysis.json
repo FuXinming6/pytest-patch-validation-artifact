@@ -1,0 +1,2277 @@
+{
+  "controls": {
+    "mutant-01": {
+      "selected": 116,
+      "full_failures": 8,
+      "runs": 20,
+      "hits": 6,
+      "wilson": [
+        0.1454772448676072,
+        0.5189728183535175
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 1,
+      "exact": 0.3022958835732401
+    },
+    "mutant-09": {
+      "selected": 7,
+      "full_failures": 7,
+      "runs": 20,
+      "hits": 0,
+      "wilson": [
+        1.1641727053856966e-17,
+        0.1611251580528119
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 1,
+      "exact": 0.018434407830421384
+    },
+    "mutant-10": {
+      "selected": 12,
+      "full_failures": 12,
+      "runs": 20,
+      "hits": 1,
+      "wilson": [
+        0.00888144880079576,
+        0.236131193446735
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 0,
+      "exact": 0.053310660910696805
+    },
+    "retry-parse": {
+      "selected": 9,
+      "full_failures": 8,
+      "runs": 20,
+      "hits": 0,
+      "wilson": [
+        1.1641727053856966e-17,
+        0.1611251580528119
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 0,
+      "exact": 0.02698489278408933
+    },
+    "timeout-connect": {
+      "selected": 5,
+      "full_failures": 1,
+      "runs": 20,
+      "hits": 0,
+      "wilson": [
+        1.1641727053856966e-17,
+        0.1611251580528119
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 0,
+      "exact": 0.0018939393939394478
+    },
+    "timeout-validate": {
+      "selected": 173,
+      "full_failures": 1,
+      "runs": 20,
+      "hits": 1,
+      "wilson": [
+        0.00888144880079576,
+        0.236131193446735
+      ],
+      "trace_matches": 20,
+      "runs_with_unconfirmed_failure_only": 0,
+      "exact": 0.06553030303030305
+    }
+  },
+  "queue_order": [
+    "green:mutant-01",
+    "mutant-09",
+    "green:retry-parse",
+    "mutant-10",
+    "green:timeout-connect",
+    "timeout-validate"
+  ],
+  "map_seconds": 185.1730724000081,
+  "scenarios": {
+    "completion": {
+      "line": 58.35802959998546,
+      "full": 402.3889255000104,
+      "line_with_new_map": 243.53110199999355
+    },
+    "first_failure": {
+      "line": 47.95008749997942,
+      "full": 229.74603830001433,
+      "line_with_new_map": 233.1231598999875
+    }
+  },
+  "file_trace_replay": {
+    "10": {
+      "groups": [
+        {
+          "seed": 0,
+          "files": [
+            "test/test_wait.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 1,
+          "files": [
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_ssl.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 2,
+          "files": [
+            "test/test_compatibility.py",
+            "test/test_filepost.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 3,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_no_ssl.py",
+            "test/test_queue_monkeypatch.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 4,
+          "files": [
+            "test/test_no_ssl.py",
+            "test/test_response.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 5,
+          "files": [
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": false,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 6,
+          "files": [
+            "test/test_connection.py",
+            "test/test_no_ssl.py",
+            "test/with_dummyserver/test_connection.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 7,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_filepost.py",
+            "test/with_dummyserver/test_connection.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 8,
+          "files": [
+            "test/test_collections.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 9,
+          "files": [
+            "test/test_http2_connection.py",
+            "test/test_proxymanager.py",
+            "test/test_ssltransport.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 10,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_compatibility.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 11,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_ssltransport.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 12,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_fields.py",
+            "test/test_ssltransport.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 13,
+          "files": [
+            "test/test_ssltransport.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 14,
+          "files": [
+            "test/test_connectionpool.py",
+            "test/test_filepost.py",
+            "test/with_dummyserver/test_https.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 15,
+          "files": [
+            "test/test_compatibility.py",
+            "test/test_response.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 16,
+          "files": [
+            "test/test_http2_connection.py",
+            "test/test_poolmanager.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 17,
+          "files": [
+            "test/test_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 18,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_poolmanager.py",
+            "test/test_ssltransport.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 19,
+          "files": [
+            "test/test_http2_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        }
+      ],
+      "all_detected": 0,
+      "wilson": [
+        1.1641727053856966e-17,
+        0.1611251580528119
+      ]
+    },
+    "25": {
+      "groups": [
+        {
+          "seed": 0,
+          "files": [
+            "test/test_collections.py",
+            "test/test_ssl.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 1,
+          "files": [
+            "test/test_collections.py",
+            "test/test_exceptions.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 2,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_compatibility.py",
+            "test/test_exceptions.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 3,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_ssl.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 4,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_proxymanager.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 5,
+          "files": [
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_http2_probe.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssltransport.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 6,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_http2_probe.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 7,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_collections.py",
+            "test/test_exceptions.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connectionpool.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 8,
+          "files": [
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_filepost.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 9,
+          "files": [
+            "test/test_exceptions.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 10,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 11,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_connection.py",
+            "test/test_fields.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 12,
+          "files": [
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_http2_probe.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": false,
+            "retry-parse": false,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 13,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_connection.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": false,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 14,
+          "files": [
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_http2_connection.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 15,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_connectionpool.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 16,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_probe.py",
+            "test/test_ssltransport.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 17,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_http2_connection.py",
+            "test/test_queue_monkeypatch.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 18,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_poolmanager.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 19,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_poolmanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connection.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        }
+      ],
+      "all_detected": 6,
+      "wilson": [
+        0.1454772448676072,
+        0.5189728183535175
+      ]
+    },
+    "50": {
+      "groups": [
+        {
+          "seed": 0,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 1,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_filepost.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_ssltransport.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 2,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_filepost.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 3,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": false,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 4,
+          "files": [
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 5,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 6,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_connectionpool.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 7,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_compatibility.py",
+            "test/test_fields.py",
+            "test/test_poolmanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 8,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connectionpool.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 9,
+          "files": [
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 10,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": false,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 11,
+          "files": [
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": false,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 12,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 13,
+          "files": [
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 14,
+          "files": [
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 15,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 16,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_http2_probe.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 17,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 18,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_exceptions.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 19,
+          "files": [
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        }
+      ],
+      "all_detected": 9,
+      "wilson": [
+        0.25819785825562847,
+        0.6579146575496526
+      ]
+    },
+    "75": {
+      "groups": [
+        {
+          "seed": 0,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 1,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 2,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 3,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_poolmanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 4,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 5,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 6,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 7,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_filepost.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 8,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 9,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 10,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 11,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_util.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 12,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 13,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 14,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 15,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_response.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 16,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 17,
+          "files": [
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_filepost.py",
+            "test/test_http2_connection.py",
+            "test/test_no_ssl.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        },
+        {
+          "seed": 18,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/contrib/test_socks.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_connectionpool.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_probe.py",
+            "test/test_proxymanager.py",
+            "test/test_response.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_util.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_https.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": true,
+            "timeout-validate": true
+          }
+        },
+        {
+          "seed": 19,
+          "files": [
+            "test/contrib/test_pyopenssl.py",
+            "test/contrib/test_pyopenssl_dependencies.py",
+            "test/test_collections.py",
+            "test/test_compatibility.py",
+            "test/test_connection.py",
+            "test/test_exceptions.py",
+            "test/test_fields.py",
+            "test/test_http2_connection.py",
+            "test/test_http2_probe.py",
+            "test/test_no_ssl.py",
+            "test/test_poolmanager.py",
+            "test/test_proxymanager.py",
+            "test/test_queue_monkeypatch.py",
+            "test/test_ssl.py",
+            "test/test_ssltransport.py",
+            "test/test_wait.py",
+            "test/with_dummyserver/test_chunked_transfer.py",
+            "test/with_dummyserver/test_connection.py",
+            "test/with_dummyserver/test_connectionpool.py",
+            "test/with_dummyserver/test_no_ssl.py",
+            "test/with_dummyserver/test_proxy_poolmanager.py",
+            "test/with_dummyserver/test_socketlevel.py"
+          ],
+          "detected": {
+            "mutant-01": true,
+            "mutant-09": true,
+            "mutant-10": true,
+            "retry-parse": true,
+            "timeout-connect": false,
+            "timeout-validate": false
+          }
+        }
+      ],
+      "all_detected": 18,
+      "wilson": [
+        0.6989663547715196,
+        0.9721335187862308
+      ]
+    }
+  },
+  "additional_budget_groups": {
+    "50": {
+      "groups": 10,
+      "hits": 4,
+      "agreement": 10,
+      "draws": [
+        {
+          "seed": 0,
+          "detected": false,
+          "nodes": 792,
+          "matches_trace": true
+        },
+        {
+          "seed": 1,
+          "detected": false,
+          "nodes": 1203,
+          "matches_trace": true
+        },
+        {
+          "seed": 2,
+          "detected": false,
+          "nodes": 1026,
+          "matches_trace": true
+        },
+        {
+          "seed": 3,
+          "detected": false,
+          "nodes": 1738,
+          "matches_trace": true
+        },
+        {
+          "seed": 4,
+          "detected": false,
+          "nodes": 1348,
+          "matches_trace": true
+        },
+        {
+          "seed": 5,
+          "detected": true,
+          "nodes": 1724,
+          "matches_trace": true
+        },
+        {
+          "seed": 6,
+          "detected": false,
+          "nodes": 791,
+          "matches_trace": true
+        },
+        {
+          "seed": 7,
+          "detected": true,
+          "nodes": 1784,
+          "matches_trace": true
+        },
+        {
+          "seed": 8,
+          "detected": true,
+          "nodes": 1322,
+          "matches_trace": true
+        },
+        {
+          "seed": 9,
+          "detected": true,
+          "nodes": 1950,
+          "matches_trace": true
+        }
+      ]
+    },
+    "75": {
+      "groups": 10,
+      "hits": 10,
+      "agreement": 10,
+      "draws": [
+        {
+          "seed": 0,
+          "detected": true,
+          "nodes": 2038,
+          "matches_trace": true
+        },
+        {
+          "seed": 1,
+          "detected": true,
+          "nodes": 2209,
+          "matches_trace": true
+        },
+        {
+          "seed": 2,
+          "detected": true,
+          "nodes": 2176,
+          "matches_trace": true
+        },
+        {
+          "seed": 3,
+          "detected": true,
+          "nodes": 2257,
+          "matches_trace": true
+        },
+        {
+          "seed": 4,
+          "detected": true,
+          "nodes": 2102,
+          "matches_trace": true
+        },
+        {
+          "seed": 5,
+          "detected": true,
+          "nodes": 1886,
+          "matches_trace": true
+        },
+        {
+          "seed": 6,
+          "detected": true,
+          "nodes": 1867,
+          "matches_trace": true
+        },
+        {
+          "seed": 7,
+          "detected": true,
+          "nodes": 2122,
+          "matches_trace": true
+        },
+        {
+          "seed": 8,
+          "detected": true,
+          "nodes": 2093,
+          "matches_trace": true
+        },
+        {
+          "seed": 9,
+          "detected": true,
+          "nodes": 2321,
+          "matches_trace": true
+        }
+      ]
+    }
+  }
+}

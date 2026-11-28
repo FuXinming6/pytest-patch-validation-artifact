@@ -1,0 +1,574 @@
+{
+  "median_ms": {
+    "retry": {
+      "cold": 12.3730455,
+      "warm": 1.0478144999999999
+    },
+    "timeout": {
+      "cold": 8.3989555,
+      "warm": 1.366012
+    }
+  },
+  "records": [
+    {
+      "module": "retry",
+      "trial": 0,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.412373
+    },
+    {
+      "module": "retry",
+      "trial": 0,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 14.661502
+    },
+    {
+      "module": "retry",
+      "trial": 1,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.626879
+    },
+    {
+      "module": "retry",
+      "trial": 1,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.144188
+    },
+    {
+      "module": "retry",
+      "trial": 2,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.679476
+    },
+    {
+      "module": "retry",
+      "trial": 2,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.020957
+    },
+    {
+      "module": "retry",
+      "trial": 3,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.083229
+    },
+    {
+      "module": "retry",
+      "trial": 3,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.771102
+    },
+    {
+      "module": "retry",
+      "trial": 4,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.11979
+    },
+    {
+      "module": "retry",
+      "trial": 4,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.388896
+    },
+    {
+      "module": "retry",
+      "trial": 5,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.874549
+    },
+    {
+      "module": "retry",
+      "trial": 5,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.093379
+    },
+    {
+      "module": "retry",
+      "trial": 6,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 15.937696
+    },
+    {
+      "module": "retry",
+      "trial": 6,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.074672
+    },
+    {
+      "module": "retry",
+      "trial": 7,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.243252
+    },
+    {
+      "module": "retry",
+      "trial": 7,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 13.191149
+    },
+    {
+      "module": "retry",
+      "trial": 8,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.991917
+    },
+    {
+      "module": "retry",
+      "trial": 8,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.018372
+    },
+    {
+      "module": "retry",
+      "trial": 9,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.978774
+    },
+    {
+      "module": "retry",
+      "trial": 9,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.594537
+    },
+    {
+      "module": "retry",
+      "trial": 10,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.121123
+    },
+    {
+      "module": "retry",
+      "trial": 10,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 13.088816
+    },
+    {
+      "module": "retry",
+      "trial": 11,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.715036
+    },
+    {
+      "module": "retry",
+      "trial": 11,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.909689
+    },
+    {
+      "module": "retry",
+      "trial": 12,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.814634
+    },
+    {
+      "module": "retry",
+      "trial": 12,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 10.781767
+    },
+    {
+      "module": "retry",
+      "trial": 13,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.928165
+    },
+    {
+      "module": "retry",
+      "trial": 13,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.811173
+    },
+    {
+      "module": "retry",
+      "trial": 14,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.891484
+    },
+    {
+      "module": "retry",
+      "trial": 14,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.7982
+    },
+    {
+      "module": "retry",
+      "trial": 15,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.888458
+    },
+    {
+      "module": "retry",
+      "trial": 15,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.699903
+    },
+    {
+      "module": "retry",
+      "trial": 16,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.007149
+    },
+    {
+      "module": "retry",
+      "trial": 16,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.2266
+    },
+    {
+      "module": "retry",
+      "trial": 17,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.095513
+    },
+    {
+      "module": "retry",
+      "trial": 17,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.357195
+    },
+    {
+      "module": "retry",
+      "trial": 18,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.009775
+    },
+    {
+      "module": "retry",
+      "trial": 18,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 11.520376
+    },
+    {
+      "module": "retry",
+      "trial": 19,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 0.895161
+    },
+    {
+      "module": "retry",
+      "trial": 19,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 12.729652
+    },
+    {
+      "module": "timeout",
+      "trial": 0,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.908438
+    },
+    {
+      "module": "timeout",
+      "trial": 0,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.438694
+    },
+    {
+      "module": "timeout",
+      "trial": 1,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.098414
+    },
+    {
+      "module": "timeout",
+      "trial": 1,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.275946
+    },
+    {
+      "module": "timeout",
+      "trial": 2,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.385704
+    },
+    {
+      "module": "timeout",
+      "trial": 2,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.223985
+    },
+    {
+      "module": "timeout",
+      "trial": 3,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.238132
+    },
+    {
+      "module": "timeout",
+      "trial": 3,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 7.543976
+    },
+    {
+      "module": "timeout",
+      "trial": 4,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.764933
+    },
+    {
+      "module": "timeout",
+      "trial": 4,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.412207
+    },
+    {
+      "module": "timeout",
+      "trial": 5,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 9.813457
+    },
+    {
+      "module": "timeout",
+      "trial": 5,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.862493
+    },
+    {
+      "module": "timeout",
+      "trial": 6,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.692692
+    },
+    {
+      "module": "timeout",
+      "trial": 6,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.853975
+    },
+    {
+      "module": "timeout",
+      "trial": 7,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.789921
+    },
+    {
+      "module": "timeout",
+      "trial": 7,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.472845
+    },
+    {
+      "module": "timeout",
+      "trial": 8,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.597618
+    },
+    {
+      "module": "timeout",
+      "trial": 8,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.471018
+    },
+    {
+      "module": "timeout",
+      "trial": 9,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 9.222631
+    },
+    {
+      "module": "timeout",
+      "trial": 9,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 2.742244
+    },
+    {
+      "module": "timeout",
+      "trial": 10,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.633605
+    },
+    {
+      "module": "timeout",
+      "trial": 10,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.037765
+    },
+    {
+      "module": "timeout",
+      "trial": 11,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.600443
+    },
+    {
+      "module": "timeout",
+      "trial": 11,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.329721
+    },
+    {
+      "module": "timeout",
+      "trial": 12,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.0636
+    },
+    {
+      "module": "timeout",
+      "trial": 12,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.209386
+    },
+    {
+      "module": "timeout",
+      "trial": 13,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.118789
+    },
+    {
+      "module": "timeout",
+      "trial": 13,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.369196
+    },
+    {
+      "module": "timeout",
+      "trial": 14,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.802264
+    },
+    {
+      "module": "timeout",
+      "trial": 14,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.713884
+    },
+    {
+      "module": "timeout",
+      "trial": 15,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.158235
+    },
+    {
+      "module": "timeout",
+      "trial": 15,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 7.76516
+    },
+    {
+      "module": "timeout",
+      "trial": 16,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 7.831959
+    },
+    {
+      "module": "timeout",
+      "trial": 16,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.177212
+    },
+    {
+      "module": "timeout",
+      "trial": 17,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.162224
+    },
+    {
+      "module": "timeout",
+      "trial": 17,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.642411
+    },
+    {
+      "module": "timeout",
+      "trial": 18,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 7.805685
+    },
+    {
+      "module": "timeout",
+      "trial": 18,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.402303
+    },
+    {
+      "module": "timeout",
+      "trial": 19,
+      "state": "warm",
+      "resident_fraction_before_query": 1.0,
+      "ms": 1.156582
+    },
+    {
+      "module": "timeout",
+      "trial": 19,
+      "state": "cold",
+      "resident_fraction_before_query": 0.0,
+      "ms": 8.170232
+    }
+  ]
+}

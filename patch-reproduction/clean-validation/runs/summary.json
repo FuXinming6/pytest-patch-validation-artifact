@@ -1,0 +1,118 @@
+{
+  "deadline_s": 15.0,
+  "deadline_counts": {
+    "line": {
+      "trials": 6,
+      "hits": 6,
+      "completed": 5,
+      "hits_in_completed": 5,
+      "median_first_failure_s": 4.259159850000287
+    },
+    "file": {
+      "trials": 6,
+      "hits": 6,
+      "completed": 1,
+      "hits_in_completed": 1,
+      "median_first_failure_s": 5.66825639999297
+    },
+    "random": {
+      "trials": 30,
+      "hits": 3,
+      "completed": 28,
+      "hits_in_completed": 3,
+      "median_first_failure_s": 4.170235600002343
+    }
+  },
+  "build_s": 185.1730724000081,
+  "prefix": [
+    {
+      "k": 1,
+      "variant": "mutant-01",
+      "selected_s": 201.0026509000163,
+      "full_s": 67.01348239999788,
+      "delta_s": -133.98916850001842
+    },
+    {
+      "k": 2,
+      "variant": "mutant-09",
+      "selected_s": 212.60568160002003,
+      "full_s": 136.0088562000019,
+      "delta_s": -76.59682540001813
+    },
+    {
+      "k": 3,
+      "variant": "mutant-10",
+      "selected_s": 217.85555570000724,
+      "full_s": 203.7860864999966,
+      "delta_s": -14.069469200010644
+    },
+    {
+      "k": 4,
+      "variant": "retry-parse",
+      "selected_s": 228.6484149000171,
+      "full_s": 260.4772195999976,
+      "delta_s": 31.828804699980537
+    },
+    {
+      "k": 5,
+      "variant": "timeout-connect",
+      "selected_s": 232.90546340000583,
+      "full_s": 327.2258557000023,
+      "delta_s": 94.32039229999646
+    },
+    {
+      "k": 6,
+      "variant": "timeout-validate",
+      "selected_s": 240.0657756000146,
+      "full_s": 393.6680000000051,
+      "delta_s": 153.60222439999052
+    }
+  ],
+  "order_crossover_counts": {
+    "4": 720
+  },
+  "early_rejection_prefix": [
+    {
+      "k": 1,
+      "variant": "mutant-01",
+      "full_s": 18.265241200002492,
+      "fresh_map_s": 190.1536516000051,
+      "existing_map_s": 4.98057919999701
+    },
+    {
+      "k": 2,
+      "variant": "mutant-09",
+      "full_s": 34.64938030000485,
+      "fresh_map_s": 195.0090244000021,
+      "existing_map_s": 9.835951999993995
+    },
+    {
+      "k": 3,
+      "variant": "mutant-10",
+      "full_s": 40.110325600006036,
+      "fresh_map_s": 198.9592147999938,
+      "existing_map_s": 13.786142399985692
+    },
+    {
+      "k": 4,
+      "variant": "retry-parse",
+      "full_s": 57.546765600010986,
+      "fresh_map_s": 202.90052090000245,
+      "existing_map_s": 17.727448499994352
+    },
+    {
+      "k": 5,
+      "variant": "timeout-connect",
+      "full_s": 66.33517230000871,
+      "fresh_map_s": 206.71041919999698,
+      "existing_map_s": 21.53734679998888
+    },
+    {
+      "k": 6,
+      "variant": "timeout-validate",
+      "full_s": 75.06194910001068,
+      "fresh_map_s": 211.51013090000197,
+      "existing_map_s": 26.337058499993873
+    }
+  ]
+}

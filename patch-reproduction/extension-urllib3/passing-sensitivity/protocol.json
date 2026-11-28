@@ -1,0 +1,35 @@
+{
+  "paired_queues": [
+    [
+      [
+        "green:mutant-01",
+        "mutant-09",
+        "retry-parse",
+        "mutant-10",
+        "timeout-connect",
+        "timeout-validate"
+      ],
+      [
+        "full",
+        "screen-confirm"
+      ]
+    ],
+    [
+      [
+        "mutant-01",
+        "green:mutant-09",
+        "green:retry-parse",
+        "green:mutant-10",
+        "green:timeout-connect",
+        "green:timeout-validate"
+      ],
+      [
+        "screen-confirm",
+        "full"
+      ]
+    ]
+  ],
+  "pytest_maxfail": 1,
+  "map": "existing",
+  "nodes": 2640
+}

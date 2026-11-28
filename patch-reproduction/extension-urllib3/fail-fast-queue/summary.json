@@ -1,0 +1,637 @@
+{
+  "runs": [
+    {
+      "round": 1,
+      "strategy": "full",
+      "seconds": 237.66090620000614,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 69.60570720001124,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1891,
+          "nodes": 2640,
+          "seconds": 17.33656160000828,
+          "first_failure_s": 16.889421600004425,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.24073039999348,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 226,
+          "nodes": 2640,
+          "seconds": 6.739991699985694,
+          "first_failure_s": 6.312106800003676,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 68.2245438999962,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 1785,
+          "nodes": 2640,
+          "seconds": 9.342606699996395,
+          "first_failure_s": 8.914455299993278,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "strategy": "line",
+      "seconds": 49.8051752000174,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.14536619998398237,
+          "failure": [],
+          "calls": 116,
+          "nodes": 116,
+          "seconds": 15.23336750001181,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.007064799981890246,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1,
+          "nodes": 7,
+          "seconds": 5.787535000010394,
+          "first_failure_s": 5.40123119999771,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.004307199997128919,
+          "failure": [],
+          "calls": 9,
+          "nodes": 9,
+          "seconds": 14.969912500004284,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.006655200006207451,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 1,
+          "nodes": 12,
+          "seconds": 4.3940310000034515,
+          "first_failure_s": 3.94544060001499,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.011927799991099164,
+          "failure": [],
+          "calls": 5,
+          "nodes": 5,
+          "seconds": 4.163961200014455,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.005343400000128895,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 30,
+          "nodes": 173,
+          "seconds": 5.015025500004413,
+          "first_failure_s": 4.669629600015469,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "strategy": "line",
+      "seconds": 47.48892669999623,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.005294100003084168,
+          "failure": [],
+          "calls": 116,
+          "nodes": 116,
+          "seconds": 14.495295800006716,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.006826700002420694,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1,
+          "nodes": 7,
+          "seconds": 5.002918899990618,
+          "first_failure_s": 4.6982295000052545,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.0055296999926213175,
+          "failure": [],
+          "calls": 9,
+          "nodes": 9,
+          "seconds": 14.74316079998971,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.004151300003286451,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 1,
+          "nodes": 12,
+          "seconds": 4.159256600018125,
+          "first_failure_s": 3.7523592000070494,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0035598000104073435,
+          "failure": [],
+          "calls": 5,
+          "nodes": 5,
+          "seconds": 3.9605940000037663,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.0035798999888356775,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 30,
+          "nodes": 173,
+          "seconds": 5.0444663999951445,
+          "first_failure_s": 4.698558500007493,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "strategy": "full",
+      "seconds": 232.2643072999781,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 67.1748188000056,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1891,
+          "nodes": 2640,
+          "seconds": 16.520978399988962,
+          "first_failure_s": 15.990682900010142,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 67.91629379999358,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 226,
+          "nodes": 2640,
+          "seconds": 5.653588499990292,
+          "first_failure_s": 5.368692699994426,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.02761960000498,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 1785,
+          "nodes": 2640,
+          "seconds": 8.7950202000211,
+          "first_failure_s": 8.326047500013374,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "strategy": "full",
+      "seconds": 231.99321590000181,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.78491970000323,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1891,
+          "nodes": 2640,
+          "seconds": 16.215145099995425,
+          "first_failure_s": 15.830510699976003,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 67.31541389998165,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 226,
+          "nodes": 2640,
+          "seconds": 5.763895900017815,
+          "first_failure_s": 5.396233500010567,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.46859309999854,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 1785,
+          "nodes": 2640,
+          "seconds": 9.246803299989551,
+          "first_failure_s": 8.799800299981143,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "strategy": "line",
+      "seconds": 46.674425200006226,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.027534399996511638,
+          "failure": [],
+          "calls": 116,
+          "nodes": 116,
+          "seconds": 13.699730599997565,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.017770700011169538,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1,
+          "nodes": 7,
+          "seconds": 4.914812599978177,
+          "first_failure_s": 4.610104699997464,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.01790219999384135,
+          "failure": [],
+          "calls": 9,
+          "nodes": 9,
+          "seconds": 14.914938200003235,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.004611899988958612,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 1,
+          "nodes": 12,
+          "seconds": 4.042828700010432,
+          "first_failure_s": 3.7180565999879036,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.01921319999382831,
+          "failure": [],
+          "calls": 5,
+          "nodes": 5,
+          "seconds": 4.023122699989472,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.005454099999042228,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 30,
+          "nodes": 173,
+          "seconds": 4.856246400013333,
+          "first_failure_s": 4.570940100005828,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "strategy": "line",
+      "seconds": 46.7523557000095,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.004799500020453706,
+          "failure": [],
+          "calls": 116,
+          "nodes": 116,
+          "seconds": 14.054242900019744,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.005989099998259917,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1,
+          "nodes": 7,
+          "seconds": 5.000967700005276,
+          "first_failure_s": 4.6341505000018515,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.005667599994922057,
+          "failure": [],
+          "calls": 9,
+          "nodes": 9,
+          "seconds": 14.772019800002454,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.0064876000105869025,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 1,
+          "nodes": 12,
+          "seconds": 4.000200699985726,
+          "first_failure_s": 3.695489199977601,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0035376000159885734,
+          "failure": [],
+          "calls": 5,
+          "nodes": 5,
+          "seconds": 3.9561320999928284,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.005378299974836409,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 30,
+          "nodes": 173,
+          "seconds": 4.884184200025629,
+          "first_failure_s": 4.557544900017092,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "strategy": "full",
+      "seconds": 233.14282410001033,
+      "candidates": [
+        {
+          "candidate": "green:mutant-01",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.35470890000579,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-09",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/with_dummyserver/test_chunked_transfer.py::TestChunkedTransfer::test_preserve_chunked_on_retry_after"
+          ],
+          "calls": 1891,
+          "nodes": 2640,
+          "seconds": 16.45902389998082,
+          "first_failure_s": 16.032179899979383,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:retry-parse",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 66.58777849999024,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "mutant-10",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/contrib/test_pyopenssl.py::TestSocketClosing::test_connection_refused"
+          ],
+          "calls": 226,
+          "nodes": 2640,
+          "seconds": 5.5826819999783766,
+          "first_failure_s": 5.257712899998296,
+          "timed_out": false,
+          "exit_code": 1
+        },
+        {
+          "candidate": "green:timeout-connect",
+          "lookup_s": 0.0,
+          "failure": [],
+          "calls": 2640,
+          "nodes": 2640,
+          "seconds": 69.23423130001174,
+          "first_failure_s": null,
+          "timed_out": false,
+          "exit_code": 0
+        },
+        {
+          "candidate": "timeout-validate",
+          "lookup_s": 0.0,
+          "failure": [
+            "test/test_util.py::TestUtil::test_invalid_timeouts[kwargs5-less than or equal]"
+          ],
+          "calls": 1785,
+          "nodes": 2640,
+          "seconds": 8.759523500018986,
+          "first_failure_s": 8.31173850002233,
+          "timed_out": false,
+          "exit_code": 1
+        }
+      ]
+    }
+  ],
+  "historical_map_seconds": 185.1730724000081
+}

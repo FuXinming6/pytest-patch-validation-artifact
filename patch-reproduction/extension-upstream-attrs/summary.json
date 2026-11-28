@@ -1,0 +1,53 @@
+{
+  "base": {
+    "seconds": 14.187980099988636,
+    "nodes": 1348,
+    "failures": [
+      "tests/test_hooks.py::TestTransformHook::test_hook_generator",
+      "tests/test_iterator_probe.py::test_field_transformer_iterator"
+    ]
+  },
+  "map": {
+    "seconds": 57.69698469998548,
+    "nodes": 1348,
+    "failures": [
+      "tests/test_hooks.py::TestTransformHook::test_hook_generator",
+      "tests/test_iterator_probe.py::test_field_transformer_iterator"
+    ]
+  },
+  "anchor": 451,
+  "candidates": {
+    "first": {
+      "full": {
+        "seconds": 14.068349300010595,
+        "nodes": 1348,
+        "failures": [
+          "tests/test_iterator_probe.py::test_field_transformer_iterator"
+        ]
+      },
+      "selected": {
+        "seconds": 3.2940725999942515,
+        "nodes": 13,
+        "failures": [
+          "tests/test_iterator_probe.py::test_field_transformer_iterator"
+        ]
+      },
+      "missed": [],
+      "additional": []
+    },
+    "final": {
+      "full": {
+        "seconds": 13.584410799987381,
+        "nodes": 1348,
+        "failures": []
+      },
+      "selected": {
+        "seconds": 3.1467601000040304,
+        "nodes": 13,
+        "failures": []
+      },
+      "missed": [],
+      "additional": []
+    }
+  }
+}
